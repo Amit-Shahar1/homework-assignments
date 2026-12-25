@@ -3,4 +3,12 @@
     <string name="left">Left</string>
     <string name="right">Right</string>
     <string name="crash">Caught by an exam!</string>
+    <string name="distance">🏁</string>
+    <string name="coins">🪙</string>
+    <string name="buttons_slow">Buttons - Slow</string>
+    <string name="buttons_fast">Buttons - Fast</string>
+    <string name="sensor_mode">Sensors - Tilt</string>
+    <string name="high_scores">High Scores</string>
+    <string name="location_denied">Location permission denied - scores will be saved without location</string>
+    <string name="no_location">No location for this score</string>
 </resources>

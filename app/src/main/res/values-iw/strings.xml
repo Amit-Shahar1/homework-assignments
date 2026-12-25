@@ -4,4 +4,12 @@
     <string name="left">שמאלה</string>
     <string name="right">ימינה</string>
     <string name="crash">נתפסת במבחן!</string>
+    <string name="distance">🏁</string>
+    <string name="coins">🪙</string>
+    <string name="buttons_slow">כפתורים - איטי</string>
+    <string name="buttons_fast">כפתורים - מהיר</string>
+    <string name="sensor_mode">חיישנים - הטיה</string>
+    <string name="high_scores">טבלת שיאים</string>
+    <string name="location_denied">אין הרשאת מיקום - השיאים יישמרו בלי מיקום</string>
+    <string name="no_location">אין מיקום לשיא הזה</string>
 </resources>
