@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- coin -->
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M4,24A20,20 0,1 0,44 24A20,20 0,1 0,4 24Z" />
+    <!-- inner circle -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M10,24A14,14 0,1 0,38 24A14,14 0,1 0,10 24Z" />
+    <!-- star -->
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M24,14L26.9,20.6L34,21.2L28.6,25.9L30.2,33L24,29.3L17.8,33L19.4,25.9L14,21.2L21.1,20.6Z" />
+</vector>

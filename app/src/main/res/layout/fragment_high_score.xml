@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.HighScoreFragment">
+
+    <com.google.android.material.textview.MaterialTextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/default_margin"
+        android:gravity="center"
+        android:text="@string/high_scores"
+        android:textColor="@color/afeka_green"
+        android:textSize="@dimen/title_size"
+        android:textStyle="bold" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/highScore_LBL_row0"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:textColor="@color/black"
+        android:textSize="@dimen/text_size"
+        tools:text="1. 250  (🏁 150  🪙 10)" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/highScore_LBL_row1"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:textColor="@color/black"
+        android:textSize="@dimen/text_size"
+        tools:text="2. 250  (🏁 150  🪙 10)" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/highScore_LBL_row2"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:textColor="@color/black"
+        android:textSize="@dimen/text_size"
+        tools:text="3. 250  (🏁 150  🪙 10)" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/highScore_LBL_row3"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:textColor="@color/black"
+        android:textSize="@dimen/text_size"
+        tools:text="4. 250  (🏁 150  🪙 10)" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/highScore_LBL_row4"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:textColor="@color/black"
+        android:textSize="@dimen/text_size"
+        tools:text="5. 250  (🏁 150  🪙 10)" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/highScore_LBL_row5"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:textColor="@color/black"
+        android:textSize="@dimen/text_size"
+        tools:text="6. 250  (🏁 150  🪙 10)" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/highScore_LBL_row6"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:textColor="@color/black"
+        android:textSize="@dimen/text_size"
+        tools:text="7. 250  (🏁 150  🪙 10)" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/highScore_LBL_row7"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:textColor="@color/black"
+        android:textSize="@dimen/text_size"
+        tools:text="8. 250  (🏁 150  🪙 10)" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/highScore_LBL_row8"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:textColor="@color/black"
+        android:textSize="@dimen/text_size"
+        tools:text="9. 250  (🏁 150  🪙 10)" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/highScore_LBL_row9"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:textColor="@color/black"
+        android:textSize="@dimen/text_size"
+        tools:text="10. 250  (🏁 150  🪙 10)" />
+
+</androidx.appcompat.widget.LinearLayoutCompat>
